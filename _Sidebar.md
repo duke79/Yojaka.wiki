@@ -1,1 +1,1 @@
-This is the side bar.
+This is the side bar. Can it have a very long line before it breaks? How will it behave?
